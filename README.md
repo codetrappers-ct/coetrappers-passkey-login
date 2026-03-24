@@ -1,12 +1,12 @@
-# Coetrappers Passkey Login
+# Codetrappers Passkey Login
 
-`coetrappers-passkey-login` is a wordpress plugin for the Coetrappers project set.
+`codetrappers-passkey-login` is a wordpress plugin for the Codetrappers project set.
 Starter plugin for passwordless WordPress login with passkey-oriented hooks and settings.
 The codebase is scaffolded to be a clean starting point, not a complete production feature.
 
 ## Project Summary
 
-- Slug: `coetrappers-passkey-login`
+- Slug: `codetrappers-passkey-login`
 - Type: WordPress plugin
 - Focus: authentication, security, passkeys
 
@@ -32,8 +32,8 @@ The codebase is scaffolded to be a clean starting point, not a complete producti
 
 ## How To Extend It
 
-- Activate `coetrappers-passkey-login` from the Plugins screen.
-- Use `coetrappers-passkey-login.php` as the primary bootstrap file for extension work.
+- Activate `codetrappers-passkey-login` from the Plugins screen.
+- Use `codetrappers-passkey-login.php` as the primary bootstrap file for extension work.
 - Keep feature logic inside dedicated classes rather than expanding the root file.
 
 ## Development Notes

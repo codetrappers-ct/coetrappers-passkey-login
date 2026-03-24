@@ -1,5 +1,5 @@
 {
-  "name": "coetrappers/coetrappers-passkey-login",
+  "name": "codetrappers/codetrappers-passkey-login",
   "description": "Starter plugin for passwordless WordPress login with passkey-oriented hooks and settings.",
   "type": "wordpress-plugin",
   "license": "GPL-2.0-or-later",
@@ -8,7 +8,7 @@
   },
   "autoload": {
     "psr-4": {
-      "Coetrappers\\\\CoetrappersPasskeyLogin\\\\": "includes/"
+      "Codetrappers\\\\CodetrappersPasskeyLogin\\\\": "includes/"
     }
   }
 }

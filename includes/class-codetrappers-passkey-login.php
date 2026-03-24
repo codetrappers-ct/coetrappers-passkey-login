@@ -1,12 +1,12 @@
 <?php
-namespace Coetrappers\CoetrappersPasskeyLogin;
+namespace Codetrappers\CodetrappersPasskeyLogin;
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-class CoetrappersPasskeyLoginPlugin {
-	const OPTION_KEY = 'coetrappers-passkey-login_settings';
+class CodetrappersPasskeyLoginPlugin {
+	const OPTION_KEY = 'codetrappers-passkey-login_settings';
 
 	public function boot() {
 		add_action( 'init', array( $this, 'register_post_meta' ) );
@@ -17,7 +17,7 @@ class CoetrappersPasskeyLoginPlugin {
 	public function register_post_meta() {
 		register_post_meta(
 			'',
-			'_coetrappers-passkey-login_status',
+			'_codetrappers-passkey-login_status',
 			array(
 				'show_in_rest'      => true,
 				'single'            => true,
@@ -63,7 +63,7 @@ class CoetrappersPasskeyLoginPlugin {
 
 		$screen = function_exists( 'get_current_screen' ) ? get_current_screen() : null;
 
-		if ( ! $screen || 'settings_page_coetrappers-passkey-login' === $screen->id ) {
+		if ( ! $screen || 'settings_page_codetrappers-passkey-login' === $screen->id ) {
 			return;
 		}
 
@@ -75,7 +75,7 @@ class CoetrappersPasskeyLoginPlugin {
 
 		printf(
 			'<div class="notice notice-info"><p>%s</p></div>',
-			esc_html__( 'Coetrappers Passkey Login starter is active. Extend the bootstrap logic in includes/class-coetrappers-passkey-login.php.', 'coetrappers-passkey-login' )
+			esc_html__( 'Codetrappers Passkey Login starter is active. Extend the bootstrap logic in includes/class-codetrappers-passkey-login.php.', 'codetrappers-passkey-login' )
 		);
 	}
 }
